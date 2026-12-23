@@ -1,0 +1,748 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NBA直播_高清NBA在线观看_篮球赛事赛程实时比分</title>
+<meta name="description" content="NBA直播官方站点，提供NBA高清直播、今日赛程、实时比分与精彩回放，覆盖常规赛、季后赛及全明星赛事，多端流畅观看。">
+<meta name="keywords" content="NBA直播,NBA在线观看,篮球直播,赛程,比分,季后赛">
+<link rel="canonical" href="https://www.nbalive.example/">
+<meta property="og:title" content="NBA直播_高清NBA在线观看_篮球赛事赛程实时比分">
+<meta property="og:description" content="NBA直播官方站点，提供NBA高清直播、今日赛程、实时比分与精彩回放。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1a4fd6;
+  --brand-dark:#123aa0;
+  --brand-light:#e8eeff;
+  --accent:#f2600c;
+  --ink:#121826;
+  --ink-soft:#475069;
+  --line:#dde3f0;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,24,38,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+.container{width:min(1180px,92vw);margin-inline:auto}
+
+/* 顶部 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.28rem;letter-spacing:.02em}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),#4f7dff);
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:800;
+  box-shadow:0 4px 14px rgba(26,79,214,.35);
+}
+.logo b{color:var(--brand)}
+nav.desktop{display:flex;gap:.25rem;flex-wrap:wrap}
+nav.desktop a{
+  padding:.45rem .8rem;border-radius:9px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+nav.desktop a:hover,nav.desktop a:focus-visible{background:var(--brand-light);color:var(--brand-dark);outline:none}
+.nav-tools{display:flex;align-items:center;gap:.6rem}
+.btn{
+  border:0;cursor:pointer;border-radius:10px;padding:.55rem 1.1rem;font-size:.92rem;font-weight:600;
+  transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn:focus-visible{outline:3px solid #99b4ff;outline-offset:2px}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 4px 14px rgba(26,79,214,.3)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:var(--brand-light);color:var(--brand-dark)}
+.btn-ghost:hover{background:#d8e3ff}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;width:42px;height:42px;cursor:pointer;font-size:1.1rem;color:var(--ink)}
+nav.mobile{display:none;flex-direction:column;gap:.2rem;padding:0 0 1rem}
+nav.mobile.open{display:flex}
+nav.mobile a{padding:.6rem .7rem;border-radius:9px;color:var(--ink-soft);border-bottom:1px solid var(--line)}
+nav.mobile a:last-child{border-bottom:0}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(circle at 78% 18%,rgba(242,96,12,.32),transparent 42%),
+    radial-gradient(circle at 12% 82%,rgba(90,140,255,.35),transparent 45%),
+    linear-gradient(140deg,#0d1b45 0%,#12285e 48%,#0a1433 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(120deg,rgba(255,255,255,.05) 0 1px,transparent 1px 120px);
+  opacity:.5;
+}
+.hero-inner{
+  position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;
+  align-items:center;padding:3.6rem 0 3.2rem;
+}
+.hero h1{font-size:clamp(1.8rem,3.4vw,2.9rem);line-height:1.28;margin:.6rem 0 1rem;font-weight:800}
+.hero h1 em{font-style:normal;color:#ffb27a}
+.hero p{color:#cddaf5;max-width:44ch;margin:0 0 1.6rem}
+.kicker{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:700;letter-spacing:.08em;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  padding:.3rem .8rem;border-radius:999px;color:#ffd9bd;
+}
+.live-dot{width:8px;height:8px;border-radius:50%;background:#ff5a3c;box-shadow:0 0 0 4px rgba(255,90,60,.25);animation:pulse 1.8s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 9px rgba(255,90,60,0)}}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;max-width:430px}
+.hero-stats div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:12px;padding:.8rem;text-align:center}
+.hero-stats strong{display:block;font-size:1.32rem;color:#fff}
+.hero-stats span{font-size:.8rem;color:#a9bce4}
+.hero-media{border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.4);border:1px solid rgba(255,255,255,.14);position:relative}
+.hero-media figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1rem 1.1rem;font-size:.85rem;font-weight:600;
+  background:linear-gradient(to top,rgba(4,10,28,.92),transparent);
+}
+
+/* 通用区块 */
+section{padding:3.4rem 0}
+.sec-head{margin-bottom:1.9rem;max-width:72ch}
+.sec-head h2{font-size:clamp(1.4rem,2.2vw,1.95rem);margin:.2rem 0 .6rem;font-weight:800;line-height:1.35}
+.sec-head p{color:var(--ink-soft);margin:0}
+.eyebrow{color:var(--brand);font-size:.82rem;font-weight:700;letter-spacing:.12em}
+
+/* 直播卡片 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;
+  font-size:.88rem;color:var(--ink-soft);cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:#a9c0ff;color:var(--brand-dark)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:0 4px 12px rgba(26,79,214,.28)}
+.chip:focus-visible{outline:3px solid #99b4ff;outline-offset:2px}
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .22s,box-shadow .22s,border-color .22s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9caf7}
+.card-thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#0e1730}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.92);color:var(--brand-dark);
+  font-size:.75rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;
+}
+.tag.live{background:#ff5630;color:#fff;display:inline-flex;align-items:center;gap:.35rem}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.card-body h3{font-size:1.05rem;margin:0;line-height:1.45}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:#6a7490;border-top:1px dashed var(--line);padding-top:.7rem}
+.match-info{display:flex;align-items:center;gap:.5rem;font-weight:700;font-size:.95rem;color:var(--brand-dark)}
+.match-info span{color:#9aa5bf;font-weight:500}
+.actions{display:flex;gap:.45rem}
+.ico{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.3rem .62rem;font-size:.8rem;
+  cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;color:var(--ink-soft);transition:all .2s;
+}
+.ico:hover{border-color:#a9c0ff;color:var(--brand-dark);background:var(--brand-light)}
+.ico:focus-visible{outline:3px solid #99b4ff;outline-offset:2px}
+.ico.fav{background:#fff3e6;border-color:#ffbe8a;color:#c04a00}
+.ico.liked{background:var(--brand-light);border-color:#a9c0ff;color:var(--brand-dark)}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2.6rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* 搜索 */
+.search-bar{display:flex;gap:.6rem;max-width:460px;margin-bottom:1.4rem}
+.search-bar input{
+  flex:1;border:1px solid var(--line);border-radius:10px;padding:.6rem .9rem;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-bar input:focus{outline:2px solid #99b4ff;border-color:var(--brand)}
+
+/* 赛程表 */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:600px;font-size:.93rem}
+th,td{padding:.78rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#f0f4ff;color:var(--brand-dark);font-weight:700;font-size:.86rem;letter-spacing:.02em}
+tbody tr:hover{background:#fafbff}
+.status{font-size:.78rem;font-weight:700;padding:.16rem .55rem;border-radius:999px;display:inline-block}
+.status.up{background:#fff0ea;color:#c8400f}
+.status.done{background:#eef2f9;color:#5b6685}
+.status.win{background:var(--brand-light);color:var(--brand-dark)}
+
+/* 特色两栏 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split-media{border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.list-check{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.list-check li{position:relative;padding-left:1.9rem;color:var(--ink-soft)}
+.list-check li::before{
+  content:"✓";position:absolute;left:0;top:.05rem;width:1.35rem;height:1.35rem;border-radius:50%;
+  background:var(--brand-light);color:var(--brand-dark);font-size:.78rem;font-weight:800;display:grid;place-items:center;
+}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:900px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;transition:border-color .2s,box-shadow .2s}
+.faq details[open]{border-color:#a9c0ff;box-shadow:var(--shadow)}
+.faq summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:800}
+.faq details[open] summary::after{content:"－"}
+.faq p{margin:.7rem 0 0;color:var(--ink-soft);font-size:.93rem}
+
+/* 底部 */
+footer.site{background:#0d1428;color:#b9c5e0;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer a{display:block;padding:.22rem 0;font-size:.9rem;color:#a6b3d2}
+footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.1rem;font-size:.84rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8e9cbd}
+
+/* 浮动工具 */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.05rem;box-shadow:0 8px 22px rgba(26,79,214,.4);
+  opacity:0;visibility:hidden;transform:translateY(12px);transition:all .28s;z-index:60;
+}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top:hover{background:var(--brand-dark)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);z-index:80;
+  background:#121826;color:#fff;padding:.62rem 1.15rem;border-radius:10px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .28s;box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:2.8rem 0}
+  .hero-media{order:-1}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.desktop{display:none}
+  .burger{display:block}
+  section{padding:2.4rem 0}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.6rem}
+  .hero-stats strong{font-size:1.05rem}
+  .grid-3{grid-template-columns:1fr}
+  .search-bar{flex-direction:column}
+  .foot-grid{grid-template-columns:1fr;gap:1.4rem}
+  .nav-tools .btn-ghost{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="NBA直播首页">
+      <span class="logo-mark" aria-hidden="true">NP</span>
+      <span>NBA<b>直播</b></span>
+    </a>
+    <nav class="desktop" aria-label="主导航">
+      <a href="#live">正在直播</a>
+      <a href="#schedule">今日赛程</a>
+      <a href="#guide">观看指南</a>
+      <a href="#analysis">赛事解析</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="nav-tools">
+      <button class="btn btn-ghost" id="shareBtn" type="button">分享站点</button>
+      <button class="btn btn-primary" id="burger" type="button" aria-label="展开导航" aria-expanded="false">
+        <span class="burger" style="display:inline;border:0;width:auto;height:auto">☰</span>
+      </button>
+    </div>
+  </div>
+  <nav class="container mobile" id="mobileNav" aria-label="移动端导航">
+    <a href="#live">正在直播</a>
+    <a href="#schedule">今日赛程</a>
+    <a href="#guide">观看指南</a>
+    <a href="#analysis">赛事解析</a>
+    <a href="#faq">常见问题</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="kicker"><span class="live-dot" aria-hidden="true"></span>2026 冬季赛程进行中</span>
+        <h1>NBA直播，随时随地看清<em>每一场关键球</em></h1>
+        <p>从东部强强对话到西部争冠对决，NBA直播汇集常规赛、季后赛与全明星赛事的高清信号，配备实时比分、技术统计与赛后回放，多端同步畅看整季篮球赛季。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#live">进入直播频道</a>
+          <a class="btn btn-ghost" href="#schedule">查看今日赛程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1,230+</strong><span>赛季场次</span></div>
+          <div><strong>30 支</strong><span>球队全覆盖</span></div>
+          <div><strong>1080P</strong><span>高清直播</span></div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://picsum.photos/seed/nbalivehero/900/560" width="900" height="560" loading="eager" alt="篮球队在室内球场进行NBA直播比赛，球员跃起争抢篮板，观众席灯光全亮">
+        <figcaption>篮下对抗与快攻回合实时呈现，NBA直播信号全程稳定</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="live">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">LIVE CHANNEL</span>
+        <h2>NBA直播频道 · 正在播放与即将开赛</h2>
+        <p>按赛事类型筛选您关注的NBA直播场次，点击“点赞”“收藏”记录偏好，页面会实时反馈状态，方便下一场直接找到。</p>
+      </div>
+
+      <div class="search-bar" role="search">
+        <input id="searchInput" type="search" placeholder="搜索球队、球员或赛事，如 湖人 / 掘金 / 圣诞大战" aria-label="搜索NBA直播场次">
+        <button class="btn btn-primary" id="searchBtn" type="button">搜索</button>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="赛事筛选">
+        <button class="chip active" data-cat="all" type="button">全部场次</button>
+        <button class="chip" data-cat="常规赛" type="button">常规赛</button>
+        <button class="chip" data-cat="季后赛" type="button">季后赛</button>
+        <button class="chip" data-cat="全明星" type="button">全明星</button>
+        <button class="chip" data-cat="回放" type="button">精彩回放</button>
+      </div>
+
+      <div class="grid grid-3" id="liveGrid"></div>
+    </div>
+  </section>
+
+  <section id="schedule">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">SCHEDULE</span>
+        <h2>今日NBA直播赛程与实时比分</h2>
+        <p>以下为 2026 年 12 月 3 日的NBA直播排期，开赛时间均为北京时间。比分数据在直播过程中持续刷新，便于无法看直播的球迷快速掌握战况。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="visually-hidden" style="position:absolute;left:-9999px">2026年12月3日NBA直播赛程表</caption>
+          <thead>
+            <tr><th>时间</th><th>赛事</th><th>对阵</th><th>比分</th><th>状态</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>08:00</td><td>常规赛</td><td>凯尔特人 vs 尼克斯</td><td>112 : 106</td><td><span class="status win">已结束</span></td></tr>
+            <tr><td>09:30</td><td>常规赛</td><td>湖人 vs 掘金</td><td>98 : 101</td><td><span class="status win">已结束</span></td></tr>
+            <tr><td>11:00</td><td>NBA直播</td><td>勇士 vs 太阳</td><td>74 : 71</td><td><span class="status up">进行中</span></td></tr>
+            <tr><td>19:30</td><td>NBA直播</td><td>雄鹿 vs 76人</td><td>—</td><td><span class="status done">待开赛</span></td></tr>
+            <tr><td>21:00</td><td>NBA直播</td><td>独行侠 vs 雷霆</td><td>—</td><td><span class="status done">待开赛</span></td></tr>
+            <tr><td>23:30</td><td>NBA直播</td><td>马刺 vs 森林狼</td><td>—</td><td><span class="status done">待开赛</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="container split">
+      <div>
+        <span class="eyebrow">VIEWING GUIDE</span>
+        <h2>NBA直播观看指南：三步找到你想看的那一场</h2>
+        <p style="color:var(--ink-soft)">很多球迷第一次使用NBA直播服务时会遇到信号源不清楚、找不到回放等问题。按照下面的流程操作，通常几十秒内就能进入高清画面。</p>
+        <ul class="list-check">
+          <li>第一步，在频道页选择比赛日，确认主队与客队的中文译名，避免看错场次。</li>
+          <li>第二步，开赛前五分钟进入NBA直播页面，播放器会自动识别网络带宽并切换至1080P或720P。</li>
+          <li>第三步，若网络波动，可切换备用线路；比赛结束后回放通常在终场十小时内上线。</li>
+          <li>第四步，收藏关注的球队，后续NBA直播开赛前会提前在页面上方提示。</li>
+        </ul>
+      </div>
+      <figure class="split-media">
+        <img src="https://picsum.photos/seed/nbahighlight2/900/620" width="900" height="620" loading="lazy" alt="球迷在客厅用电视观看NBA直播，茶几上放着零食与记分牌笔记">
+        <figcaption style="padding:.9rem 1rem;font-size:.88rem;color:var(--ink-soft);background:#fff;border-top:1px solid var(--line)">客厅大屏与手机小屏同步观看NBA直播，通勤路上也不错过第四节</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="analysis" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">MATCH ANALYSIS</span>
+        <h2>NBA直播赛事解析与看点点评</h2>
+        <p>除了看比分，NBA直播的乐趣在于读战术。以下内容围绕近期焦点战整理，帮助你在观看直播时抓住攻防节奏与关键回合。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/nbatactic1/720/405" loading="lazy" width="720" height="405" alt="NBA教练在暂停时于战术板上布置挡拆战术，球员围拢聆听">
+            <span class="tag">战术解读</span>
+          </div>
+          <div class="card-body">
+            <h3>挡拆后的错位，是第四节的分水岭</h3>
+            <p>强队往往在末节把持球人拉到三分线外两步，利用连续掩护制造大个换防。NBA直播中若看到对方连续两次同一侧挡拆，通常意味着他们在测试防守底线。</p>
+            <div class="card-meta"><span>2026-12-01</span><span>阅读 3 分钟</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/nbatactic2/720/405" loading="lazy" width="720" height="405" alt="NBA球员在快攻中运球推进，身后防守队员追赶，场馆观众起立">
+            <span class="tag">节奏观察</span>
+          </div>
+          <div class="card-body">
+            <h3>回合数上升，年轻球队用速度换空间</h3>
+            <p>本赛季多支年轻队伍把每48分钟回合数推高到100以上，快攻得分占比随之上升。观看NBA直播时可以留意后场篮板后的第一次传球方向。</p>
+            <div class="card-meta"><span>2026-12-02</span><span>阅读 4 分钟</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/nbatactic3/720/405" loading="lazy" width="720" height="405" alt="NBA球员在三分线外出手投篮，防守球员伸手封盖，篮筐位于画面右侧">
+            <span class="tag">关键球员</span>
+          </div>
+          <div class="card-body">
+            <h3>持球核心的出手选择，决定了比赛走向</h3>
+            <p>数据上看似效率平平的中距离，在最后两分钟往往成为最稳妥的解法。NBA直播解说常强调“接管时刻”，指的正是这种主动压低节奏、连续单打的阶段。</p>
+            <div class="card-meta"><span>2026-12-03</span><span>阅读 3 分钟</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">SEASON STORY</span>
+        <h2>一个赛季的NBA直播，讲了些什么</h2>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-thumb"><img src="https://picsum.photos/seed/nbastory1/720/405" loading="lazy" width="720" height="405" alt="NBA常规赛开场前球员在通道排队，灯光聚焦在球场地板上"></div>
+          <div class="card-body">
+            <h3>十月到四月：常规赛的长跑</h3>
+            <p>八十二场比赛排布在半年里，背靠背与长途客场考验阵容深度。NBA直播的镜头会记录下替补席每一次庆祝与不满，这些细节构成了赛季的真实质感，也解释了为什么冠军往往来自轮换最稳定的球队。</p>
+            <div class="card-meta"><span>赛季专题</span><span>常规赛</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-thumb"><img src="https://picsum.photos/seed/nbastory2/720/405" loading="lazy" width="720" height="405" alt="NBA季后赛现场，观众席举起荧光棒，赛场中央显示比赛倒计时"></div>
+          <div class="card-body">
+            <h3>四月之后：七场四胜的窒息感</h3>
+            <p>进入季后赛，每一轮系列赛都会被反复研究。NBA直播的解说会把对位细节摊开来讲：谁负责换防、谁被针对、谁的犯规数率先告急。系列赛的转折常常出现在第三场与第五场的中段。</p>
+            <div class="card-meta"><span>赛季专题</span><span>季后赛</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-thumb"><img src="https://picsum.photos/seed/nbastory3/720/405" loading="lazy" width="720" height="405" alt="NBA全明星周末的三分球大赛现场，球员站在弧顶等待出手计时"></div>
+          <div class="card-body">
+            <h3>二月那一周：全明星的另一种温度</h3>
+            <p>常规赛暂停，技巧挑战与三分远投登上舞台。全明星身份的评选、新秀赛季的初次亮相，都在这几天被集中讨论。喜欢轻松节奏的球迷，常把这一周当作整季NBA直播的休整站。</p>
+            <div class="card-meta"><span>赛季专题</span><span>全明星</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>NBA直播常见问题</h2>
+        <p>关于直播信号、画质、回放与赛程时间的常见疑问，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>NBA直播的画质会随网络自动调整吗？</summary>
+          <p>会。播放器会在开播后根据当前带宽选择初始清晰度，并在播放过程中持续检测丢包率。若画面出现缓冲，可手动切换至更低的清晰度或更换备用线路，通常十秒内可以恢复流畅。</p>
+        </details>
+        <details>
+          <summary>没有看直播，还能找到完整回放吗？</summary>
+          <p>可以。大部分NBA直播场次会在终场后十小时内上线完整回放，部分焦点战更早。回放页面保留了技术统计与原音解说，支持倍速观看，方便快速浏览第四节的关键回合。</p>
+        </details>
+        <details>
+          <summary>赛程时间显示的是北京时间吗？</summary>
+          <p>是的，页面中的NBA直播赛程统一换算为北京时间，并标注赛事类型。若临时调整开赛时间，赛程表会在确认后同步更新，建议开赛前再核对一次时间。</p>
+        </details>
+        <details>
+          <summary>如何收藏关注的球队，让开赛提醒更准确？</summary>
+          <p>在频道页点击对应场次的“收藏”按钮，按钮会切换为已收藏状态并在本机保存偏好。之后访问页面时，与收藏球队相关的NBA直播场次会被优先展示，方便快速进入。</p>
+        </details>
+        <details>
+          <summary>手机上观看NBA直播需要注意什么？</summary>
+          <p>建议优先使用稳定的无线网络，横屏观看可让画面更贴合视口。若在移动网络下观看，可在设置中限制清晰度上限，避免长时间直播带来的流量压力。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">STAY CONNECTED</span>
+        <h2>加入NBA直播观赛社群</h2>
+        <p>把NBA直播加入收藏夹，并在赛前订阅开赛提醒，不错过每一场焦点战。也欢迎把你喜欢的球星与球队分享给同样看球的伙伴。</p>
+      </div>
+      <div class="hero-actions">
+        <button class="btn btn-primary" id="copyBtn" type="button">复制本站链接</button>
+        <button class="btn btn-ghost" id="shareBtn2" type="button">分享给球友</button>
+        <a class="btn btn-ghost" href="#live">回到直播频道</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>NBA直播</h4>
+        <p style="font-size:.9rem;max-width:34ch;color:#a6b3d2">专注篮球赛事的高清观看体验，覆盖常规赛、季后赛与全明星，实时比分与精彩回放一站可得。</p>
+      </div>
+      <div>
+        <h4>热门频道</h4>
+        <a href="#live">正在直播</a>
+        <a href="#schedule">今日赛程</a>
+        <a href="#analysis">赛事解析</a>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <a href="#guide">观看指南</a>
+        <a href="#faq">常见问题</a>
+        <a href="#top">返回顶部</a>
+      </div>
+      <div>
+        <h4>关于赛事</h4>
+        <a href="#schedule">实时比分</a>
+        <a href="#analysis">战术点评</a>
+        <a href="#live">球队收藏</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 NBA直播 · 篮球赛事观看服务</span>
+      <span>页面更新时间：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"NBA直播",
+  "url":"https://www.nbalive.example/",
+  "description":"NBA直播官方站点，提供NBA高清直播、今日赛程、实时比分与精彩回放。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"NBA直播",
+    "url":"https://www.nbalive.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.nbalive.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var matches = [
+    {title:"湖人 vs 掘金 · 西部焦点对决",cat:"常规赛",time:"今日 09:30",status:"直播中",live:true,img:"nba1",desc:"两队近五次交手胜负各半，詹姆斯与约基奇的策应对位依旧看点十足，NBA直播全程提供技术统计。"},
+    {title:"勇士 vs 太阳 · 三分大战",cat:"常规赛",time:"今日 11:00",status:"直播中",live:true,img:"nba2",desc:"外线火力是双方共同标签，比赛节奏偏快，适合喜欢高回合数比赛的球迷观看。"},
+    {title:"凯尔特人 vs 尼克斯 · 东部强强",cat:"常规赛",time:"今日 08:00",status:"回放中",live:false,img:"nba3",desc:"防守强度拉满的一场较量，末节最后两分钟出现三次关键抢断，回放已完整上线。"},
+    {title:"雄鹿 vs 76人 · 内线对抗",cat:"常规赛",time:"今日 19:30",status:"即将开赛",live:false,img:"nba4",desc:"禁区得分与篮板保护将决定比赛走向，赛前可查看双方近十场净效率对比。"},
+    {title:"独行侠 vs 雷霆 · 年轻核心对决",cat:"季后赛",time:"今日 21:00",status:"即将开赛",live:false,img:"nba5",desc:"系列赛关键战，挡拆后的换防策略与罚球命中率是观察重点，NBA直播提供多机位信号。"},
+    {title:"马刺 vs 森林狼 · 新秀成长记",cat:"常规赛",time:"今日 23:30",status:"即将开赛",live:false,img:"nba6",desc:"年轻内线的护框表现值得关注，比赛适合从第一节开始完整观看。"},
+    {title:"全明星周末 · 三分球大赛",cat:"全明星",time:"12月20日",status:"预告",live:false,img:"nba7",desc:"弧顶到两侧底角的五个投篮点，计时制的紧张感从第一轮就拉满。"},
+    {title:"全明星周末 · 技巧挑战赛",cat:"全明星",time:"12月20日",status:"预告",live:false,img:"nba8",desc:"运球、传球与投篮的连贯性考验，短时高效的比赛单元。"},
+    {title:"经典回放 · 圣诞大战五佳球",cat:"回放",time:"已上线",status:"回放",live:false,img:"nba9",desc:"精选节日大战中的空接、绝杀与封盖瞬间，带原音解说，适合碎片时间重温。"},
+    {title:"经典回放 · 总决赛抢七第四节",cat:"回放",time:"已上线",status:"回放",live:false,img:"nba10",desc:"最后十二分钟的每一次攻防都被完整保留，是体会压力篮球的最佳素材。"}
+  ];
+
+  var grid = document.getElementById("liveGrid");
+  var searchInput = document.getElementById("searchInput");
+  var searchBtn = document.getElementById("searchBtn");
+  var filters = document.getElementById("filters");
+  var currentCat = "all";
+  var currentKw = "";
+  var favs = {};
+  var likes = {};
+
+  function toast(msg){
+    var t = document.getElementById("toast");
+    t.textContent = msg;
+    t.classList.add("show");
+    clearTimeout(t._timer);
+    t._timer = setTimeout(function(){ t.classList.remove("show"); }, 1900);
+  }
+
+  function render(){
+    var kw = currentKw.trim().toLowerCase();
+    var list = matches.filter(function(m){
+      var okCat = currentCat === "all" || m.cat === currentCat;
+      var okKw = !kw || (m.title + " " + m.desc + " " + m.cat).toLowerCase().indexOf(kw) > -1;
+      return okCat && okKw;
+    });
+
+    if(!list.length){
+      grid.innerHTML = '<div class="empty">没有找到匹配的NBA直播场次，试试“湖人”“季后赛”“回放”等关键词。</div>';
+      updateAllActions();
+      return;
+    }
+
+    grid.innerHTML = list.map(function(m, i){
+      var id = m.img;
+      var isFav = !!favs[id];
+      var likeCount = 128 + (likes[id] || 0);
+      return '<article class="card" data-id="' + id + '">' +
+        '<div class="card-thumb">' +
+          '<img src="https://picsum.photos/seed/' + m.img + '/720/405" loading="lazy" width="720" height="405" alt="' + m.title + '的NBA直播现场画面">' +
+          '<span class="tag ' + (m.live ? 'live' : '') + '">' + (m.live ? '● LIVE' : m.cat) + '</span>' +
+        '</div>' +
+        '<div class="card-body">' +
+          '<div class="match-info">' + m.title.split('·')[0].trim() + ' <span>· ' + m.time + '</span></div>' +
+          '<h3>' + m.title + '</h3>' +
+          '<p>' + m.desc + '</p>' +
+          '<div class="card-meta">' +
+            '<span>' + m.status + '</span>' +
+            '<div class="actions">' +
+              '<button class="ico like-btn' + (likes[id] > 0 ? ' liked' : '') + '" type="button" data-id="' + id + '" aria-label="点赞 ' + m.title + '">👍 <b>' + likeCount + '</b></button>' +
+              '<button class="ico fav-btn' + (isFav ? ' fav' : '') + '" type="button" data-id="' + id + '" aria-label="收藏 ' + m.title + '">' + (isFav ? '★ 已收藏' : '☆ 收藏') + '</button>' +
+            '</div>' +
+          '</div>' +
+        '</div>' +
+      '</article>';
+    }).join("");
+    updateAllActions();
+  }
+
+  function updateAllActions(){
+    grid.querySelectorAll(".like-btn").forEach(function(b){
+      var id = b.getAttribute("data-id");
+      b.classList.toggle("liked", likes[id] > 0);
+    });
+  }
+
+  grid.addEventListener("click", function(e){
+    var like = e.target.closest(".like-btn");
+    if(like){
+      var id = like.getAttribute("data-id");
+      likes[id] = (likes[id] || 0) + 1;
+      var base = 128;
+      like.classList.add("liked");
+      like.querySelector("b").textContent = base + likes[id];
+      toast("已为这场NBA直播点赞");
+      return;
+    }
+    var fav = e.target.closest(".fav-btn");
+    if(fav){
+      var fid = fav.getAttribute("data-id");
+      favs[fid] = !favs[fid];
+      if(favs[fid]){
+        fav.classList.add("fav");
+        fav.textContent = "★ 已收藏";
+        toast("已收藏，开赛提醒更精准");
+      }else{
+        fav.classList.remove("fav");
+        fav.textContent = "☆ 收藏";
+        toast("已取消收藏");
+      }
+    }
+  });
+
+  filters.addEventListener("click", function(e){
+    var chip = e.target.closest(".chip");
+    if(!chip) return;
+    filters.querySelectorAll(".chip").forEach(function(c){ c.classList.remove("active"); });
+    chip.classList.add("active");
+    currentCat = chip.getAttribute("data-cat");
+    render();
+  });
+
+  function doSearch(){
+    currentKw = searchInput.value;
+    render();
+    var n = grid.querySelectorAll(".card").length;
+    toast(n ? "找到 " + n + " 场相关NBA直播" : "未找到匹配场次");
+  }
+  searchBtn.addEventListener("click", doSearch);
+  searchInput.addEventListener("input", function(){
+    currentKw = searchInput.value;
+    render();
+  });
+  searchInput.addEventListener("keydown", function(e){
+    if(e.key === "Enter"){ doSearch(); }
+  });
+
+  // 移动端导航
+  var burger = document.getElementById("burger");
+  var mobileNav = document.getElementById("mobileNav");
+  burger.addEventListener("click", function(){
+    var open = mobileNav.classList.toggle("open");
+    burger.setAttribute("aria-expanded", open ? "true" : "false");
+    burger.setAttribute("aria-label", open ? "收起导航" : "展开导航");
+  });
+  mobileNav.addEventListener("click", function(e){
+    if(e.target.tagName === "A"){
+      mobileNav.classList.remove("open");
+      burger.setAttribute("aria-expanded", "false");
+    }
+  });
+
+  // 分享 / 复制
+  function shareSite(){
+    if(navigator.share){
+      navigator.share({title:"NBA直播", text:"高清NBA直播、今日赛程与实时比分", url:location.href}).catch(function(){});
+    }else{
+      toast("复制页面链接后可分享给球友");
+    }
+  }
+  document.getElementById("shareBtn").addEventListener("click", shareSite);
+  document.getElementById("shareBtn2").addEventListener("click", shareSite);
+
+  document.getElementById("copyBtn").addEventListener("click", function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast("链接已复制，快去分享NBA直播"); }, function(){ toast("复制失败，请手动复制地址栏"); });
+    }else{
+      var ta = document.createElement("textarea");
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand("copy"); toast("链接已复制，快去分享NBA直播"); }catch(err){ toast("复制失败，请手动复制地址栏"); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById("toTop");
+  window.addEventListener("scroll", function(){
+    toTop.classList.toggle("show", window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
