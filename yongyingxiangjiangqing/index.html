@@ -1,0 +1,830 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>影视传媒公司_影视制作与品牌传播_短视频广告片定制方案</title>
+<meta name="description" content="星河影业是一家专业影视传媒公司，提供宣传片制作、短视频代运营、广告片拍摄、纪录片与品牌传播全案服务，已服务300余家企业客户，全案交付周期稳定可控。">
+<meta name="keywords" content="影视传媒公司,影视制作,宣传片制作,短视频代运营,广告片拍摄,品牌传播">
+<link rel="canonical" href="https://www.xinghe-media.example.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="影视传媒公司_影视制作与品牌传播_短视频广告片定制方案">
+<meta property="og:description" content="专注影视制作与品牌视觉传播的影视传媒公司，提供宣传片、广告片、短视频与纪录片全案服务。">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "星河影业影视传媒公司",
+  "alternateName": "星河影业",
+  "url": "https://www.xinghe-media.example.com/",
+  "logo": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=300&q=70",
+  "description": "星河影业是一家专注影视制作与品牌传播的影视传媒公司，提供宣传片制作、广告片拍摄、短视频代运营与纪录片拍摄服务。",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "杭州",
+    "streetAddress": "滨江区江南大道创意园B座"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-400-800-1234",
+    "contactType": "客户服务",
+    "availableLanguage": ["zh-CN"]
+  },
+  "foundingDate": "2012-05-18",
+  "numberOfEmployees": {"@type": "QuantitativeValue", "value": 86}
+}
+</script>
+<style>
+:root{
+  --brand:#1f3d7a;
+  --brand-deep:#12264d;
+  --brand-light:#3f6bd6;
+  --accent:#e4712a;
+  --accent-soft:#fdf0e5;
+  --ink:#1b2330;
+  --text:#3c4657;
+  --muted:#6b7688;
+  --line:#e2e8f2;
+  --surface:#ffffff;
+  --surface-2:#f5f8fd;
+  --radius:16px;
+  --shadow-sm:0 2px 10px rgba(18,38,77,.07);
+  --shadow-md:0 12px 34px rgba(18,38,77,.13);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--text);
+  background:var(--surface);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul,ol{margin:0;padding:0;list-style:none;}
+h1,h2,h3,h4{margin:0;color:var(--ink);line-height:1.35;font-weight:700;}
+p{margin:0 0 1rem;}
+.wrap{width:min(92%,var(--maxw));margin:0 auto;}
+.section{padding:clamp(2.6rem,6vw,4.8rem) 0;}
+.section--alt{background:var(--surface-2);}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;color:var(--brand-light);
+  font-weight:700;text-transform:uppercase;margin-bottom:.6rem;
+}
+.sec-title{font-size:clamp(1.45rem,3.2vw,2.1rem);margin-bottom:.7rem;}
+.sec-desc{color:var(--muted);max-width:60ch;margin-bottom:2rem;}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;color:var(--brand-deep);font-size:1.12rem;letter-spacing:.02em;}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand-light),var(--brand-deep));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+}
+.logo span small{display:block;font-size:.62rem;font-weight:500;color:var(--muted);letter-spacing:.18em;}
+.nav-toggle{
+  display:none;background:var(--surface-2);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;color:var(--brand-deep);cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand-light);outline-offset:2px;}
+.main-nav ul{display:flex;gap:1.35rem;align-items:center;}
+.main-nav a{font-size:.95rem;color:var(--text);padding:.25rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--brand);border-color:var(--accent);}
+.btn{
+  display:inline-block;border-radius:999px;padding:.62rem 1.4rem;font-size:.94rem;font-weight:600;
+  cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow-sm);}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);box-shadow:var(--shadow-md);}
+.btn-ghost{background:transparent;border-color:var(--brand-light);color:var(--brand);}
+.btn-ghost:hover{background:var(--brand-light);color:#fff;}
+.btn-accent{background:var(--accent);color:#fff;}
+.btn-accent:hover{background:#cf5f1c;transform:translateY(-2px);}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(115deg,rgba(18,38,77,.94),rgba(31,61,122,.82) 55%,rgba(63,107,214,.78)),
+  url("https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-inner{padding:clamp(3.2rem,9vw,6.4rem) 0;max-width:44rem;}
+.hero h1{color:#fff;font-size:clamp(1.8rem,4.6vw,3rem);margin-bottom:1rem;}
+.hero p{color:#dbe4f6;font-size:1.03rem;max-width:48ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+.hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.6rem;}
+.hero-stats div{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:.85rem .9rem;}
+.hero-stats strong{display:block;font-size:clamp(1.1rem,2.6vw,1.55rem);color:#fff;}
+.hero-stats span{font-size:.8rem;color:#cddaf5;}
+
+/* ---------- Service grid ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow-sm);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-md);border-color:#c8d6f0;}
+.card h3{font-size:1.14rem;margin-bottom:.6rem;}
+.card p{color:var(--text);font-size:.95rem;margin-bottom:.8rem;}
+.tagline{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.08em;}
+.card-media{border-radius:12px;overflow:hidden;margin-bottom:1rem;background:var(--surface-2);}
+.card-media img{transition:transform .5s;}
+.card:hover .card-media img{transform:scale(1.06);}
+.chip-list{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.4rem;}
+.chip{font-size:.78rem;background:var(--surface-2);border:1px solid var(--line);border-radius:999px;padding:.16rem .68rem;color:var(--muted);}
+
+/* ---------- Filter ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem;}
+.filter-btns{display:flex;flex-wrap:wrap;gap:.5rem;}
+.filter-btn{
+  border:1px solid var(--line);background:var(--surface);color:var(--text);
+  border-radius:999px;padding:.4rem 1rem;font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.filter-btn:hover{border-color:var(--brand-light);color:var(--brand);}
+.filter-btn.is-active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{position:relative;flex:1 1 220px;max-width:300px;}
+.search-box input{
+  width:100%;padding:.55rem 2.2rem .55rem .9rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.9rem;color:var(--ink);background:var(--surface);
+}
+.search-box input:focus{outline:2px solid var(--brand-light);outline-offset:1px;border-color:transparent;}
+.search-hint{font-size:.8rem;color:var(--accent);margin-top:.35rem;min-height:1.1rem;}
+
+/* ---------- Works ---------- */
+.work-card{display:flex;flex-direction:column;overflow:hidden;padding:0;}
+.work-card .card-media{border-radius:0;margin:0;}
+.work-body{padding:1.15rem 1.3rem 1.35rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.work-body h3{font-size:1.06rem;margin:0;}
+.work-meta{font-size:.8rem;color:var(--muted);}
+.work-actions{display:flex;gap:.6rem;margin-top:auto;padding-top:.8rem;flex-wrap:wrap;}
+.state-btn{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.82rem;border:1px solid var(--line);
+  background:var(--surface-2);border-radius:999px;padding:.32rem .8rem;cursor:pointer;color:var(--text);transition:.2s;
+}
+.state-btn:hover{border-color:var(--brand-light);color:var(--brand);}
+.state-btn.is-liked{background:#ffeef0;border-color:#ffb3bd;color:#d0344a;}
+.state-btn.is-saved{background:#eaf3ff;border-color:#a9c8f5;color:var(--brand);}
+.state-btn:focus-visible{outline:2px solid var(--brand-light);outline-offset:2px;}
+.empty-state{padding:2rem;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* ---------- About ---------- */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow-md);}
+.milestones{margin-top:1.2rem;border-left:2px solid var(--line);padding-left:1.1rem;}
+.milestones li{position:relative;padding:.35rem 0 .35rem .3rem;font-size:.94rem;}
+.milestones li::before{content:"";position:absolute;left:-1.52rem;top:.95rem;width:9px;height:9px;border-radius:50%;background:var(--accent);}
+.milestones strong{color:var(--brand-deep);}
+
+/* ---------- Process ---------- */
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step;}
+.process li{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  position:relative;box-shadow:var(--shadow-sm);
+}
+.process li::before{
+  counter-increment:step;content:"0" counter(step);position:absolute;top:.9rem;right:1.1rem;
+  font-size:1.5rem;font-weight:800;color:#dfe8f8;
+}
+.process h3{font-size:1.02rem;margin-bottom:.4rem;}
+.process p{font-size:.9rem;margin:0;}
+
+/* ---------- FAQ ---------- */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:var(--surface);margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;text-align:left;
+  background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q:focus-visible{outline:2px solid var(--brand-light);outline-offset:-2px;}
+.faq-q .plus{font-size:1.2rem;color:var(--accent);transition:transform .25s;}
+.faq-item.is-open .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem;}
+.faq-item.is-open .faq-a{max-height:340px;padding-bottom:1.1rem;}
+.faq-a p{font-size:.94rem;margin:0;color:var(--text);}
+
+/* ---------- Quotes ---------- */
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.quote{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;}
+.quote p{font-size:.95rem;font-style:normal;color:var(--text);}
+.quote footer{font-size:.84rem;color:var(--muted);}
+
+/* ---------- Contact / CTA ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 70%);
+  color:#fff;border-radius:var(--radius);padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.cta h2{color:#fff;font-size:clamp(1.4rem,3vw,1.9rem);margin-bottom:.7rem;}
+.cta p{color:#d3ddf4;}
+.cta-form{display:grid;gap:.7rem;}
+.cta-form input,.cta-form select,.cta-form textarea{
+  width:100%;padding:.66rem .9rem;border-radius:10px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.92rem;font-family:inherit;
+}
+.cta-form input::placeholder,.cta-form textarea::placeholder{color:#c8d5f0;}
+.cta-form input:focus,.cta-form select:focus,.cta-form textarea:focus{outline:2px solid var(--accent);outline-offset:1px;}
+.cta-form select option{color:#1b2330;}
+.form-msg{font-size:.85rem;color:#ffd9b8;min-height:1.1rem;}
+
+/* ---------- Toast & Top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  box-shadow:var(--shadow-md);opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:99;
+}
+.toast.is-show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.05rem;
+  box-shadow:var(--shadow-md);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.to-top.is-show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px);}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#111d34;color:#aab7d0;padding:2.8rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.7rem;}
+.site-footer a{color:#aab7d0;font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.footer-links li{margin-bottom:.4rem;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .process{grid-template-columns:repeat(2,1fr);}
+  .quotes{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .about-grid{grid-template-columns:1fr;}
+  .cta{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:var(--shadow-sm);
+  }
+  .main-nav.is-open{max-height:420px;}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:0;padding:.4rem 5%;}
+  .main-nav a{display:block;padding:.85rem 0;border-bottom:1px solid var(--line);border-left:0;}
+  .main-nav li:last-child a{border-bottom:0;}
+  .hero-stats{grid-template-columns:repeat(2,1fr);}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .process{grid-template-columns:1fr;}
+  .quotes{grid-template-columns:1fr;}
+  .filter-bar{flex-direction:column;align-items:stretch;}
+  .search-box{max-width:none;}
+}
+@media (max-width:480px){
+  .hero-actions .btn{flex:1 1 100%;text-align:center;}
+  .logo span small{display:none;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="星河影业影视传媒公司首页">
+      <span class="logo-mark" aria-hidden="true">星</span>
+      <span>星河影业<small>影视传媒公司</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#services">服务能力</a></li>
+        <li><a href="#works">作品案例</a></li>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#process">合作流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">预约咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <span class="eyebrow">影视传媒公司 · 全案制作团队</span>
+      <h1 id="hero-title">用影像讲清品牌价值：一家专注落地的影视传媒公司</h1>
+      <p>星河影业是一家集策划、拍摄、后期与传播于一体的影视传媒公司。我们为制造、科技、消费与文旅客户提供宣传片制作、广告片拍摄、短视频代运营和纪录片创作服务，把抽象的品牌主张转成可被记住的画面。</p>
+      <div class="hero-actions">
+        <a class="btn btn-accent" href="#contact">预约项目诊断</a>
+        <a class="btn btn-ghost" href="#works" style="background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)">查看代表作品</a>
+      </div>
+      <div class="hero-stats" role="list">
+        <div role="listitem"><strong>14 年</strong><span>影视制作经验</span></div>
+        <div role="listitem"><strong>300+</strong><span>企业客户合作</span></div>
+        <div role="listitem"><strong>860+</strong><span>成片交付数量</span></div>
+        <div role="listitem"><strong>98%</strong><span>项目按期交付率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <span class="eyebrow">服务能力</span>
+      <h2 class="sec-title" id="services-title">影视传媒公司能交付什么：六类核心视频业务</h2>
+      <p class="sec-desc">从单条广告片到全年视频内容矩阵，星河影业以标准化的影视制作流程承接各类需求，每个项目都配有独立导演、制片与后期团队，避免外包带来的品质波动。</p>
+
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=800&q=70" alt="影视传媒公司团队在片场调试摄影机拍摄企业宣传片" loading="lazy"></div>
+          <span class="tagline">企业品牌</span>
+          <h3>企业宣传片制作</h3>
+          <p>围绕企业实力、技术工艺与企业文化，完成企业宣传片从脚本到成片的全流程制作。擅长把厂房、产线和实验室拍出质感，让客户在展会与招商现场快速建立信任。</p>
+          <div class="chip-list"><span class="chip">招商片</span><span class="chip">形象片</span><span class="chip">工厂实景</span></div>
+        </article>
+
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="广告片拍摄现场导演与摄影指导沟通镜头调度" loading="lazy"></div>
+          <span class="tagline">投放转化</span>
+          <h3>广告片拍摄与TVC</h3>
+          <p>面向新品上市与品牌节点提供广告片拍摄服务，包含创意提案、分镜脚本、美术置景与多版本剪辑，一次拍摄即可输出竖版与横版投放素材，降低二次制作成本。</p>
+          <div class="chip-list"><span class="chip">分镜脚本</span><span class="chip">美术置景</span><span class="chip">多版本剪辑</span></div>
+        </article>
+
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?auto=format&fit=crop&w=800&q=70" alt="短视频代运营团队在直播间布置灯光与提词器" loading="lazy"></div>
+          <span class="tagline">长效内容</span>
+          <h3>短视频代运营</h3>
+          <p>按月提供选题策划、批量拍摄与账号运营，帮助品牌账号保持稳定更新节奏。团队配备编导、摄像、剪辑与投手，内容风格可按平台调性调整。</p>
+          <div class="chip-list"><span class="chip">月度选题</span><span class="chip">批量拍摄</span><span class="chip">数据复盘</span></div>
+        </article>
+
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=70" alt="纪录片摄制组手持设备进行人物访谈录制" loading="lazy"></div>
+          <span class="tagline">长期资产</span>
+          <h3>纪录片与人物专访</h3>
+          <p>以真实为骨架，记录创始人故事、技术攻关与非遗工艺。纪录片类内容生命周期长，适合用作品牌周年片、行业峰会开场片与长期传播素材。</p>
+          <div class="chip-list"><span class="chip">创始人故事</span><span class="chip">工艺纪录</span><span class="chip">周年片</span></div>
+        </article>
+
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=800&q=70" alt="后期调色师在专业调色台前进行影视后期调色" loading="lazy"></div>
+          <span class="tagline">技术支持</span>
+          <h3>后期制作与调色包装</h3>
+          <p>提供剪辑、调色、动效、三维片头与声音设计服务。影视传媒公司的后期能力直接决定成片质感，我们采用统一的色彩管理与声音标准交付。</p>
+          <div class="chip-list"><span class="chip">一级调色</span><span class="chip">三维片头</span><span class="chip">音效设计</span></div>
+        </article>
+
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="航拍无人机在山地景区上空拍摄文旅宣传片素材" loading="lazy"></div>
+          <span class="tagline">城市与文旅</span>
+          <h3>文旅与城市形象片</h3>
+          <p>为景区、城市与特色街区拍摄形象片，结合航拍、延时与人物讲述，呈现地域气质。适合文旅推介会、招商洽谈与线上目的地推广。</p>
+          <div class="chip-list"><span class="chip">航拍</span><span class="chip">延时摄影</span><span class="chip">景区推介</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section class="section section--alt" id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <span class="eyebrow">作品案例</span>
+      <h2 class="sec-title" id="works-title">近期交付项目一览</h2>
+      <p class="sec-desc">以下为星河影业近两年完成的代表性影视制作项目，可按类型筛选或输入关键词搜索，查看对应交付内容与客户反馈。</p>
+
+      <div class="filter-bar">
+        <div class="filter-btns" role="group" aria-label="作品类型筛选">
+          <button class="filter-btn is-active" data-filter="all">全部</button>
+          <button class="filter-btn" data-filter="corp">企业宣传片</button>
+          <button class="filter-btn" data-filter="ad">广告片</button>
+          <button class="filter-btn" data-filter="short">短视频</button>
+          <button class="filter-btn" data-filter="doc">纪录片</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="workSearch" placeholder="搜索案例，如：新能源、文旅" aria-label="搜索作品案例">
+          <div class="search-hint" id="searchHint" aria-live="polite"></div>
+        </div>
+      </div>
+
+      <div class="grid-3" id="workGrid">
+        <article class="card work-card" data-cat="corp" data-keyword="新能源 电池 制造 工厂">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=800&q=70" alt="新能源电池工厂产线全景，用于企业宣传片拍摄案例" loading="lazy"></div>
+          <div class="work-body">
+            <span class="tagline">企业宣传片</span>
+            <h3>新能源电池工厂形象片</h3>
+            <p class="work-meta">交付周期 26 天 · 时长 3 分 10 秒 · 双语字幕</p>
+            <p>以一条电芯的诞生为主线，串联原料、工艺、检测与装车环节，用于客户招商路演与海外展会播放。</p>
+            <div class="work-actions">
+              <button class="state-btn js-like" data-count="128">♥ 点赞 <span class="num">128</span></button>
+              <button class="state-btn js-save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-card" data-cat="ad" data-keyword="饮料 广告片 上市 TVC">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1554866585-cd94860890b7?auto=format&fit=crop&w=800&q=70" alt="饮品新品广告片拍摄中的产品特写与水花慢动作" loading="lazy"></div>
+          <div class="work-body">
+            <span class="tagline">广告片</span>
+            <h3>轻乳茶新品 TVC 广告</h3>
+            <p class="work-meta">交付周期 18 天 · 3 个版本 · 竖版同步</p>
+            <p>围绕「一口清爽」的卖点设计慢动作水花与人物场景，横竖两版同步投放，兼顾电视端与信息流。</p>
+            <div class="work-actions">
+              <button class="state-btn js-like" data-count="96">♥ 点赞 <span class="num">96</span></button>
+              <button class="state-btn js-save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-card" data-cat="short" data-keyword="短视频 代运营 家居 内容">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=70" alt="家居品牌短视频拍摄场景，客厅灯光与产品陈列" loading="lazy"></div>
+          <div class="work-body">
+            <span class="tagline">短视频代运营</span>
+            <h3>家居品牌月度短视频矩阵</h3>
+            <p class="work-meta">月更 24 条 · 12 周持续运营 · 播放环比+210%</p>
+            <p>从用户真实痛点出发设计选题，采用一镜到底与场景切换两种形式，配合投放测试筛选爆款方向。</p>
+            <div class="work-actions">
+              <button class="state-btn js-like" data-count="174">♥ 点赞 <span class="num">174</span></button>
+              <button class="state-btn js-save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-card" data-cat="doc" data-keyword="纪录片 非遗 工艺 人物">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=800&q=70" alt="非遗手工艺人工作场景纪录片拍摄画面" loading="lazy"></div>
+          <div class="work-body">
+            <span class="tagline">纪录片</span>
+            <h3>非遗竹编工艺纪录短片</h3>
+            <p class="work-meta">交付周期 32 天 · 时长 8 分钟 · 4K</p>
+            <p>用三个月跟拍记录两位匠人的日常，以克制镜头呈现手艺与时间的关系，用于品牌周年展映。</p>
+            <div class="work-actions">
+              <button class="state-btn js-like" data-count="211">♥ 点赞 <span class="num">211</span></button>
+              <button class="state-btn js-save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-card" data-cat="corp" data-keyword="文旅 城市 形象片 航拍">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1508672019048-805c876b67e2?auto=format&fit=crop&w=800&q=70" alt="城市天际线航拍镜头，用于文旅形象片案例" loading="lazy"></div>
+          <div class="work-body">
+            <span class="tagline">文旅形象片</span>
+            <h3>山地旅游度假区形象片</h3>
+            <p class="work-meta">交付周期 22 天 · 航拍 40 组镜头 · 旁白配乐</p>
+            <p>结合四季延时与游客视角，展示度假区的山地、湖泊与民宿业态，服务春季招商推介会。</p>
+            <div class="work-actions">
+              <button class="state-btn js-like" data-count="143">♥ 点赞 <span class="num">143</span></button>
+              <button class="state-btn js-save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-card" data-cat="ad" data-keyword="科技 论坛 开场片 发布会">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=70" alt="科技发布会现场大屏播放开场影片" loading="lazy"></div>
+          <div class="work-body">
+            <span class="tagline">发布会开场片</span>
+            <h3>科技峰会开场影片</h3>
+            <p class="work-meta">交付周期 15 天 · 三维动效 · 现场屏比例适配</p>
+            <p>以数据流与产品结构动效构建视觉语言，适配超宽屏现场，兼顾线上直播的竖屏切割版本。</p>
+            <div class="work-actions">
+              <button class="state-btn js-like" data-count="88">♥ 点赞 <span class="num">88</span></button>
+              <button class="state-btn js-save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-state" id="emptyState" hidden>没有找到匹配的案例，请更换关键词或切换类型。</p>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="wrap about-grid">
+      <div>
+        <span class="eyebrow">关于我们</span>
+        <h2 class="sec-title" id="about-title">一家把流程做扎实的影视传媒公司</h2>
+        <p>星河影业成立于 2012 年，核心团队来自电视栏目、广告制片与互联网内容运营三个方向。我们相信影视传媒公司的竞争力不只在创意，更在于能否把创意稳定地执行出来：脚本能否落地、片场能否按时收工、后期能否按期交付、传播能否产生真实反馈。</p>
+        <p>公司现有自有摄影灯光设备六十余套，常备摄制组 6 个，可在同一周期内并行推进多个影视制作项目。我们为每个客户配备专属制片人，负责预算拆解、进度控制与素材归档，让客户只需在关键节点做出判断。</p>
+        <ul class="milestones">
+          <li><strong>2012 年</strong>：公司成立，从企业宣传片制作起步，首年交付 21 条成片。</li>
+          <li><strong>2016 年</strong>：组建独立后期调色与声音团队，影视制作标准化流程成型。</li>
+          <li><strong>2020 年</strong>：开设短视频代运营业务线，服务客户累计超过 150 家。</li>
+          <li><strong>2023 年</strong>：建立 4K 全流程工作站与素材云端归档系统，跨地域拍摄协作常态化。</li>
+          <li><strong>2026 年</strong>：累计交付影视项目 860 余条，年度客户复购率达到 68%。</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=900&q=70" alt="影视传媒公司摄影棚内团队协作拍摄现场" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="section section--alt" id="process" aria-labelledby="process-title">
+    <div class="wrap">
+      <span class="eyebrow">合作流程</span>
+      <h2 class="sec-title" id="process-title">从沟通到上线：四步完成一次影视制作</h2>
+      <p class="sec-desc">透明流程是影视传媒公司交付稳定的前提。以下四个阶段均设有书面确认节点，避免需求偏移造成返工。</p>
+      <ol class="process">
+        <li>
+          <h3>需求诊断</h3>
+          <p>了解传播目标、受众、投放渠道与预算区间，输出书面需求确认单与参考片单，明确片长与版本数量。</p>
+        </li>
+        <li>
+          <h3>创意与脚本</h3>
+          <p>导演组提交创意方向、脚本与分镜，标注拍摄场景、道具与人员需求，确认后进入排期与预算锁定。</p>
+        </li>
+        <li>
+          <h3>拍摄执行</h3>
+          <p>制片团队负责场地、设备、演员与安全预案，现场提供监视器回放，重要镜头当日完成核对。</p>
+        </li>
+        <li>
+          <h3>后期与传播</h3>
+          <p>完成粗剪、调色、动效与声音设计，按投放平台输出对应规格，并交付清晰的素材归档包。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Quotes -->
+  <section class="section" aria-labelledby="quotes-title">
+    <div class="wrap">
+      <span class="eyebrow">客户反馈</span>
+      <h2 class="sec-title" id="quotes-title">合作方如何评价我们的影视制作服务</h2>
+      <div class="quotes">
+        <blockquote class="quote">
+          <p>「招商路演前只有三周时间，星河影业把拍摄压缩到两天完成，成片在会场播放后，客户对产线自动化程度的印象明显提升。」</p>
+          <footer>— 制造企业 市场部负责人</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>「短视频代运营不仅给了成片，还给了选题方向的复盘。三个月后我们账号的完播率从三成提高到五成以上。」</p>
+          <footer>— 家居品牌 品牌经理</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>「纪录片的拍摄方式很克制，没有强行煽情，反而更符合我们想要呈现的手艺人气质。」</p>
+          <footer>— 文旅运营方 宣传部</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section--alt" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <span class="eyebrow">常见问题</span>
+      <h2 class="sec-title" id="faq-title">选择影视传媒公司前，客户最关心的五个问题</h2>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">企业宣传片的制作周期通常多久？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>常规 2 至 3 分钟的企业宣传片，从需求确认到成片交付约 20 至 28 天。其中前期创意与脚本 5 至 7 天，拍摄 1 至 2 天，后期制作 10 至 14 天。若涉及多地拍摄或大量三维动效，周期会相应延长，我们会在启动前给出书面排期表。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">广告片拍摄与短视频代运营可以一起做吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以。很多客户在拍摄广告片时同步拍摄短视频素材，一次片场投入即可产出 10 至 20 条竖版内容。我们会把两类内容纳入同一份分镜规划，前期确定素材复用比例，避免重复拍摄带来的预算浪费。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">影视制作报价一般包含哪些部分？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>报价通常由创意策划费、拍摄制作费、后期制作费与差旅费构成。我们会把每一项拆成可核对的明细，例如摄影机型号、灯具数量、后期时长与动效条数，客户可以按传播需求自行取舍，而不是只拿到一个总额。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">成片之后能拿到原始素材吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以。项目结项后我们会提供经整理的原始素材与工程文件清单，并附一份素材说明，标注可用镜头与已使用片段。原始素材保留期为 12 个月，期间可随时申请补发。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">纪录片类项目如何保证真实性？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>纪录片坚持长周期跟拍与真实访谈，不使用摆拍式台词。我们会先在勘景阶段与拍摄对象建立沟通，明确哪些内容可以呈现、哪些需要回避，最终成片会由客户和拍摄对象共同确认事实性表述。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / Contact -->
+  <section class="section" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="contact-title">把您的传播目标交给我们，先做一次免费项目诊断</h2>
+          <p>留下联系方式与项目方向，星河影业制片人会在一个工作日内与您联系，提供参考片单、预算区间与排期建议。作为专注交付的影视传媒公司，我们更愿意先聊清楚目标，再谈报价。</p>
+          <p style="font-size:.9rem;color:#c6d3ee">服务热线：400-800-1234　｜　地址：杭州滨江区江南大道创意园 B 座</p>
+          <button class="btn btn-ghost" id="copyLink" style="border-color:rgba(255,255,255,.6);color:#fff;margin-top:.6rem">复制本页链接</button>
+        </div>
+        <form class="cta-form" id="contactForm" novalidate>
+          <label for="cfName" class="sr-only" style="position:absolute;left:-9999px">称呼</label>
+          <input id="cfName" type="text" placeholder="您的称呼" required>
+          <label for="cfPhone" style="position:absolute;left:-9999px">联系方式</label>
+          <input id="cfPhone" type="tel" placeholder="手机或邮箱" required>
+          <label for="cfType" style="position:absolute;left:-9999px">项目类型</label>
+          <select id="cfType">
+            <option>企业宣传片制作</option>
+            <option>广告片拍摄</option>
+            <option>短视频代运营</option>
+            <option>纪录片拍摄</option>
+            <option>文旅形象片</option>
+          </select>
+          <label for="cfMsg" style="position:absolute;left:-9999px">项目简述</label>
+          <textarea id="cfMsg" rows="3" placeholder="简单描述传播目标、预算区间与期望上线时间"></textarea>
+          <button class="btn btn-accent" type="submit">提交咨询</button>
+          <p class="form-msg" id="formMsg" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>星河影业 · 影视传媒公司</h4>
+        <p style="font-size:.9rem">专注影视制作与品牌视觉传播十四年，提供宣传片制作、广告片拍摄、短视频代运营、纪录片创作与后期包装服务。</p>
+      </div>
+      <div>
+        <h4>业务服务</h4>
+        <ul class="footer-links">
+          <li><a href="#services">企业宣传片制作</a></li>
+          <li><a href="#services">广告片拍摄</a></li>
+          <li><a href="#services">短视频代运营</a></li>
+          <li><a href="#services">纪录片拍摄</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul class="footer-links">
+          <li><a href="#works">作品案例</a></li>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#process">合作流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul class="footer-links">
+          <li>热线：400-800-1234</li>
+          <li>邮箱：hello@xinghe-media.example.com</li>
+          <li>地址：杭州滨江区江南大道创意园 B 座</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 星河影业影视传媒公司　保留所有权利</span>
+      <span>影视传媒公司 · 影视制作 · 品牌传播</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('is-show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('is-open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单 ☰';
+      }
+    });
+  });
+
+  /* 作品筛选 + 搜索 */
+  var buttons = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .work-card'));
+  var searchInput = document.getElementById('workSearch');
+  var searchHint = document.getElementById('searchHint');
+  var emptyState = document.getElementById('emptyState');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var term = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var kw = (card.dataset.keyword || '') + ' ' + card.textContent.toLowerCase();
+      var termOk = term === '' || kw.indexOf(term) !== -1;
+      var visible = catOk && termOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyState.hidden = shown !== 0;
+    searchHint.textContent = term ? ('“' + searchInput.value.trim() + '”匹配到 ' + shown + ' 个案例') : '';
+  }
+  buttons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      buttons.forEach(function(b){ b.classList.remove('is-active'); });
+      btn.classList.add('is-active');
+      currentFilter = btn.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.js-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      if(btn.classList.contains('is-liked')){
+        btn.classList.remove('is-liked');
+        numEl.textContent = n - 1;
+      }else{
+        btn.classList.add('is-liked');
+        numEl.textContent = n + 1;
+        showToast('已点赞该作品');
+      }
+    });
+  });
+  document.querySelectorAll('.js-save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('is-saved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('is-open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制，可分享给同事'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制，可分享给同事'); }catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 表单提交反馈 */
+  var form = document.getElementById('contactForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cfName').value.trim();
+    var phone = document.getElementById('cfPhone').value.trim();
+    if(!name || !phone){
+      formMsg.textContent = '请填写称呼与联系方式，方便制片人联系您。';
+      return;
+    }
+    formMsg.textContent = '提交成功，我们会在一个工作日内与您联系。';
+    showToast('咨询已提交，感谢关注星河影业');
+    form.reset();
+    setTimeout(function(){ formMsg.textContent = ''; }, 5000);
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('is-show'); }
+    else{ toTop.classList.remove('is-show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
